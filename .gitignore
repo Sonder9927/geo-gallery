@@ -1,0 +1,14 @@
+data/
+# figures/
+
+.marimo/
+__marimo__/
+.python-version
+
+__pycache__/
+*.pyc
+
+.venv/
+
+.DS_Store
+
